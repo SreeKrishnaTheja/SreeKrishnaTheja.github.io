@@ -53,11 +53,12 @@ a{color:inherit}
 .stats div{background:#0a5348;padding:14px 16px}
 .stats b{display:block;font-size:clamp(24px,3vw,30px);font-weight:800;color:#fff;white-space:nowrap}
 .stats small{font-size:13.5px;color:#cfe5de;line-height:1.35;display:block}
-.phone{justify-self:center;width:min(100%,290px)}
+.phone{justify-self:center;width:min(100%,300px);margin:0}
+.phone figcaption{margin-top:14px;font-size:14px;line-height:1.4;color:#d9ebe5;text-align:center}
 .phone svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 30px rgba(0,0,0,.28))}
 .dot{animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{order:-1;width:min(70%,240px)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(80%,260px);margin-top:8px}}
 </style>
 <section class="hero band"><div class="wrap">
 <div>
@@ -71,38 +72,59 @@ a{color:inherit}
 <div><b>25+</b><small>technical interviews conducted</small></div>
 </div>
 </div>
-<div class="phone" aria-label="Illustration of a phone app that logs vitals offline and syncs over clinic Wi-Fi">
-<svg viewBox="0 0 280 540" role="img">
-<defs><linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fbf9"/><stop offset="1" stop-color="#e3efe9"/></linearGradient></defs>
-<rect x="6" y="6" width="268" height="528" rx="44" fill="#0b1411"/>
-<rect x="10" y="10" width="260" height="520" rx="40" fill="#1d2a26"/>
-<rect x="20" y="20" width="240" height="500" rx="32" fill="url(#sc)"/>
-<rect x="105" y="30" width="70" height="20" rx="10" fill="#0b1411"/>
-<text x="36" y="80" font-size="12" font-weight="700" fill="#00463c" font-family="Schibsted Grotesk,sans-serif">Today's vitals</text>
+<figure class="phone" aria-label="Diabetes Without Borders app: readings saved offline, then synced over clinic Wi-Fi">
+<svg viewBox="0 0 280 560" role="img">
+<rect x="6" y="6" width="268" height="548" rx="44" fill="#0b1411"/>
+<rect x="11" y="11" width="258" height="538" rx="40" fill="#f6faf8"/>
+<rect x="105" y="22" width="70" height="20" rx="10" fill="#0b1411"/>
 <g font-family="Schibsted Grotesk,sans-serif">
-<rect x="36" y="94" width="208" height="64" rx="14" fill="#fff" stroke="#d6e4de"/>
-<text x="50" y="118" font-size="11" fill="#4b5a55">Blood glucose</text>
-<text x="50" y="144" font-size="22" font-weight="800" fill="#0f1a17">126 <tspan font-size="11" font-weight="500" fill="#4b5a55">mg/dL</tspan></text>
-<rect x="36" y="168" width="98" height="64" rx="14" fill="#fff" stroke="#d6e4de"/>
-<text x="48" y="192" font-size="11" fill="#4b5a55">BP</text>
-<text x="48" y="218" font-size="17" font-weight="800" fill="#0f1a17">128/84</text>
-<rect x="146" y="168" width="98" height="64" rx="14" fill="#fff" stroke="#d6e4de"/>
-<text x="158" y="192" font-size="11" fill="#4b5a55">Weight</text>
-<text x="158" y="218" font-size="17" font-weight="800" fill="#0f1a17">71 kg</text>
-<rect x="36" y="246" width="208" height="40" rx="12" fill="#ffe7e2"/>
-<circle cx="56" cy="266" r="5" fill="#ff6f59"/>
-<text x="70" y="270" font-size="12" font-weight="700" fill="#8a2c1d">Offline · 12 entries saved</text>
-<path d="M60 316 C100 300 180 300 220 316" fill="none" stroke="#00463c" stroke-width="2" stroke-dasharray="4 5"/>
-<circle class="dot" cx="140" cy="304" r="5" fill="#00463c"/>
-<rect x="36" y="330" width="208" height="92" rx="16" fill="#00463c"/>
-<path d="M120 368 a28 28 0 0 1 40 0 M128 377 a16 16 0 0 1 24 0" fill="none" stroke="#e6f5c8" stroke-width="3" stroke-linecap="round"/>
-<circle cx="140" cy="386" r="3.5" fill="#e6f5c8"/>
-<text x="140" y="408" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Clinic Wi-Fi · synced for review</text>
-<rect x="36" y="440" width="208" height="44" rx="22" fill="#e6f5c8"/>
-<text x="140" y="467" text-anchor="middle" font-size="13" font-weight="800" fill="#00463c">Log a reading</text>
+<text x="30" y="38" font-size="11" font-weight="700" fill="#0f1a17">9:41</text>
+<text x="250" y="38" font-size="10" font-weight="700" fill="#c0392b" text-anchor="end">No signal</text>
+<rect x="11" y="52" width="258" height="44" fill="#00463c"/>
+<text x="140" y="79" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">Diabetes Without Borders</text>
+<circle cx="34" cy="120" r="11" fill="#ff6f59"/>
+<text x="34" y="124" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="52" y="117" font-size="12.5" font-weight="800" fill="#0f1a17">At home, no network</text>
+<text x="52" y="132" font-size="10.5" fill="#4b5a55">Readings are saved on the phone</text>
+<g>
+<rect x="26" y="146" width="228" height="42" rx="11" fill="#fff" stroke="#d6e4de"/>
+<text x="38" y="164" font-size="10.5" fill="#4b5a55">Blood glucose · today</text>
+<text x="38" y="180" font-size="14" font-weight="800" fill="#0f1a17">126 mg/dL</text>
+<rect x="168" y="157" width="76" height="20" rx="10" fill="#ffe1db"/>
+<text x="206" y="171" font-size="10" font-weight="700" fill="#8a2c1d" text-anchor="middle">Saved offline</text>
+</g>
+<g>
+<rect x="26" y="196" width="228" height="42" rx="11" fill="#fff" stroke="#d6e4de"/>
+<text x="38" y="214" font-size="10.5" fill="#4b5a55">Blood pressure · today</text>
+<text x="38" y="230" font-size="14" font-weight="800" fill="#0f1a17">128/84</text>
+<rect x="168" y="207" width="76" height="20" rx="10" fill="#ffe1db"/>
+<text x="206" y="221" font-size="10" font-weight="700" fill="#8a2c1d" text-anchor="middle">Saved offline</text>
+</g>
+<g>
+<rect x="26" y="246" width="228" height="42" rx="11" fill="#fff" stroke="#d6e4de"/>
+<text x="38" y="264" font-size="10.5" fill="#4b5a55">Weight · yesterday</text>
+<text x="38" y="280" font-size="14" font-weight="800" fill="#0f1a17">71 kg</text>
+<rect x="168" y="257" width="76" height="20" rx="10" fill="#ffe1db"/>
+<text x="206" y="271" font-size="10" font-weight="700" fill="#8a2c1d" text-anchor="middle">Saved offline</text>
+</g>
+<path d="M140 298 v26" stroke="#00463c" stroke-width="2.5" stroke-dasharray="4 4"/>
+<path d="M132 318 l8 9 l8 -9" fill="none" stroke="#00463c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="dot" cx="140" cy="306" r="4" fill="#00463c"/>
+<circle cx="34" cy="350" r="11" fill="#00463c"/>
+<text x="34" y="354" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="52" y="347" font-size="12.5" font-weight="800" fill="#0f1a17">At the clinic, on Wi-Fi</text>
+<text x="52" y="362" font-size="10.5" fill="#4b5a55">Everything syncs automatically</text>
+<rect x="26" y="376" width="228" height="96" rx="16" fill="#00463c"/>
+<path d="M120 406 a28 28 0 0 1 40 0 M128 415 a16 16 0 0 1 24 0" fill="none" stroke="#e6f5c8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="140" cy="424" r="3.5" fill="#e6f5c8"/>
+<text x="140" y="446" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">12 readings synced</text>
+<text x="140" y="462" font-size="10.5" fill="#cfe5de" text-anchor="middle">Ready for the doctor to review</text>
+<rect x="26" y="486" width="228" height="42" rx="21" fill="#e6f5c8"/>
+<text x="140" y="512" font-size="13" font-weight="800" fill="#00463c" text-anchor="middle">+ Log a reading</text>
 </g>
 </svg>
-</div>
+<figcaption>‘Diabetes Without Borders’ for MSF: works with no network, then syncs at the clinic.</figcaption>
+</figure>
 </div></section>
 
 <style>
@@ -113,6 +135,7 @@ a{color:inherit}
 .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--lime);color:var(--green)}
 .tag.c{background:#ffe1db;color:#8a2c1d}
 .feat h3{font-size:22px}
+.art svg{width:100%;height:auto;display:block;border-radius:14px}
 .feat p{margin:0;color:var(--mute)}
 .feat ul{margin:0;padding-left:18px}
 .feat li{margin:4px 0}
@@ -125,6 +148,31 @@ a{color:inherit}
 <p class="lead">Three projects that show how I work: shipping under real constraints, from a live world-record event to patients with no reliable network.</p>
 <div class="feats">
 <article class="feat"><span class="tag c">World record · THG Studios, Feb 2026</span>
+<div class="art" aria-label="Illustration: attendee uploads a photo and sees themselves in a runway look">
+<svg viewBox="0 0 320 170" role="img">
+<defs><linearGradient id="rw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a26"/><stop offset="1" stop-color="#2f4540"/></linearGradient></defs>
+<rect width="320" height="170" rx="14" fill="#13201c"/>
+<path d="M120 170 L150 40 H170 L200 170 Z" fill="url(#rw)"/>
+<g fill="#e6f5c8" opacity=".55"><circle cx="40" cy="22" r="2"/><circle cx="80" cy="14" r="2"/><circle cx="240" cy="16" r="2"/><circle cx="282" cy="24" r="2"/></g>
+<g transform="translate(160 62)"><circle cy="0" r="7" fill="#f2c9a8"/><path d="M-9 10 h18 l6 44 h-30 z" fill="#ff6f59"/><rect x="-7" y="54" width="5" height="22" fill="#0f1a17"/><rect x="2" y="54" width="5" height="22" fill="#0f1a17"/></g>
+<g font-family="Schibsted Grotesk,sans-serif">
+<rect x="18" y="58" width="74" height="94" rx="12" fill="#fff"/>
+<rect x="28" y="70" width="54" height="44" rx="6" fill="#dfe9e5"/>
+<circle cx="55" cy="86" r="8" fill="#b9cbc4"/><path d="M41 112 q14 -18 28 0" fill="#b9cbc4"/>
+<text x="55" y="130" font-size="9.5" font-weight="700" fill="#0f1a17" text-anchor="middle">Upload photo</text>
+<text x="55" y="143" font-size="8.5" fill="#4b5a55" text-anchor="middle">Step 1</text>
+<path d="M98 105 h18" stroke="#e6f5c8" stroke-width="2.5"/><path d="M112 100 l6 5 l-6 5" fill="none" stroke="#e6f5c8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M204 105 h18" stroke="#e6f5c8" stroke-width="2.5"/><path d="M218 100 l6 5 l-6 5" fill="none" stroke="#e6f5c8" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="228" y="58" width="74" height="94" rx="12" fill="#fff"/>
+<rect x="238" y="70" width="54" height="44" rx="6" fill="#ffe1db"/>
+<circle cx="265" cy="82" r="6.5" fill="#f2c9a8"/><path d="M257 90 h16 l4 22 h-24 z" fill="#ff6f59"/>
+<text x="265" y="130" font-size="9.5" font-weight="700" fill="#0f1a17" text-anchor="middle">You in the look</text>
+<text x="265" y="143" font-size="8.5" fill="#4b5a55" text-anchor="middle">Step 2</text>
+<rect x="104" y="12" width="112" height="22" rx="11" fill="#e6f5c8"/>
+<text x="160" y="27" font-size="10" font-weight="800" fill="#00463c" text-anchor="middle">World record catwalk</text>
+</g>
+</svg>
+</div>
 <h3>AI virtual try-on, Front Row AI</h3>
 <p>For Runway to the Future, certified by the World Record Certification Agency as the world's first AI-driven, immersive, shoppable catwalk.</p>
 <ul><li>Developed the virtual try-on feature in the Front Row AI event app.</li><li>500+ attendees could upload a photo and see themselves in runway looks.</li></ul>
@@ -200,9 +248,12 @@ a{color:inherit}
 .foot dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:16px}
 .foot dt{color:var(--lime);font-weight:700}
 .foot dd{margin:0;overflow-wrap:anywhere}
+.leaf{display:flex;align-items:center;gap:10px}
+.leaf svg{width:28px;height:28px;flex:none}
 </style>
 <footer class="band foot" id="contact"><div class="wrap">
-<div><h2>Let's talk</h2><p>Open to software engineering roles. Based in Pune, India.</p></div>
+<div><h2>Let's talk</h2><p>Open to software engineering roles.</p>
+<p class="leaf"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34 C8 16 20 6 34 6 C34 22 24 34 8 34 Z" fill="#e6f5c8"/><path d="M8 34 C16 24 22 18 30 10" stroke="#00463c" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Away from the keyboard, I'm a plant lover, usually found tending to my plants.</p></div>
 <dl><dt>Email</dt><dd><a href="mailto:bannursreekrishna@gmail.com">bannursreekrishna@gmail.com</a></dd>
 <dt>Phone</dt><dd>9393625566</dd>
 <dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/sree-krishna-theja-b-403b68151">linkedin.com/in/sree-krishna-theja-b-403b68151</a></dd></dl>
